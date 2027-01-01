@@ -5,10 +5,10 @@ My name is a palindrome, so the header is one too. Every row of it reads the sam
 I'm Naman. I study CSE (AI & ML) at Chandigarh University and make games to play with friends, tools for my own laptop, and software a real company uses.
 
 <p align="center">
-<a href="https://adda.dosthub.online"><img src="assets/adda.svg" alt="Adda: six party games, one 4-digit room code" width="335"></a>
-<a href="https://hashazam.vercel.app"><img src="assets/hashazam.svg" alt="Hashazam: names a song from 8 seconds of sound" width="335"></a>
-<a href="https://github.com/namansohal/docsmith"><img src="assets/docsmith.svg" alt="DocSmith: 41 PDF tools that never leave your laptop" width="335"></a>
-<img src="assets/ramma.svg" alt="Ramma: runs the records of an equipment company" width="335">
+<a href="https://adda.dosthub.online"><img src="assets/adda.svg" alt="Adda: six party games, one 4-digit room code" width="280"></a>
+<a href="https://hashazam.vercel.app"><img src="assets/hashazam.svg" alt="Hashazam: names a song from 8 seconds of sound" width="280"></a><br>
+<a href="https://github.com/namansohal/docsmith"><img src="assets/docsmith.svg" alt="DocSmith: 41 PDF tools that never leave your laptop" width="280"></a>
+<img src="assets/ramma.svg" alt="Ramma: runs the records of an equipment company" width="280">
 </p>
 
 **[Adda](https://adda.dosthub.online)** is live, so get some friends and open it on your phones. Find the imposter, race for a word, or crack a secret number.
